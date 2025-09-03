@@ -1,0 +1,74 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #000814;
+    color: white;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+.portada {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.overlay {
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.logo {
+    font-size: 3rem;
+    color: cyan;
+    text-shadow: 0 0 10px cyan, 0 0 20px fuchsia;
+}
+
+.frase {
+    font-size: 1.5rem;
+    background: linear-gradient(90deg, fuchsia, cyan);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 10px 0;
+}
+
+.dj-names {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.dj h2 {
+    font-size: 1.5rem;
+    background: linear-gradient(90deg, white, cyan);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+.dj p {
+    font-size: 1rem;
+    color: #ccc;
+}
+
+#playBtn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, fuchsia, cyan);
+    color: white;
+    cursor: pointer;
+    text-shadow: 0 0 5px black;
+    transition: transform 0.2s ease;
+}
+
+#playBtn:hover {
+    transform: scale(1.1);
+}
